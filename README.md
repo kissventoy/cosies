@@ -1,4 +1,4 @@
-# Ched
+# newes
 
 [![Build Status](https://travis-ci.org/tsg-ut/automatic.svg?branch=master)](https://travis-ci.org/tsg-ut/automatic)
 
